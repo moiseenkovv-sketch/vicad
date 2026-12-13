@@ -1,0 +1,54 @@
+name: Ошибка / Bug report
+description: Что-то работает не так, как описано
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо! Не прикладывайте рабочие документы заказчиков и содержимое `.mcp.json` — в нём токен.
+        Please do not attach client documents or the contents of `.mcp.json` (it holds a token).
+  - type: input
+    id: version
+    attributes:
+      label: Версия viCAD / viCAD version
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: program
+    attributes:
+      label: Программа / Program
+      multiple: true
+      options:
+        - Revit 2026
+        - AutoCAD 2027
+        - Вертикаль AutoCAD 2027 (Civil 3D и др.)
+        - Только редактор / editor only
+    validations:
+      required: true
+  - type: input
+    id: editor
+    attributes:
+      label: Редактор / Editor
+      placeholder: "VS Code 1.107, Antigravity, Cursor…"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Что делали / Steps
+      placeholder: "1. … 2. … 3. …"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что ожидали и что получили / Expected vs actual
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Подробности в лог / Status log
+      description: Команда «viCAD: Подробности в лог», вывод канала viCAD. Пути можно сократить.
+      render: text

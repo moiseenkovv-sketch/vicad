@@ -1,0 +1,81 @@
+viCAD — End User License
+Copyright (c) 2026 viway. All rights reserved.
+
+viCAD (the Visual Studio Code extension "viway.vicad", the viCAD add-in for Autodesk Revit,
+the viCAD plug-in for Autodesk AutoCAD and the files distributed with them — "the Software")
+is proprietary software. It is licensed, not sold.
+
+1. Use. You may install and use the Software free of charge, for any lawful purpose, including
+   commercial work, on any number of computers you use.
+
+2. Restrictions. You may not:
+   a) distribute, sell, rent, sublicense or publish copies of the Software, in whole or in part,
+      other than by pointing to the official distribution channels (Visual Studio Marketplace,
+      Open VSX, https://github.com/moiseenkovv-sketch/vicad/releases);
+   b) modify the Software or create derivative works based on it;
+   c) decompile, disassemble or otherwise reverse engineer the Software, except to the extent
+      that applicable law expressly permits it notwithstanding this limitation.
+
+3. Third-party software. The Software works together with software you obtain separately —
+   Autodesk Revit, Autodesk AutoCAD, Claude Code and others — under their own licenses. You are
+   responsible for complying with them and for any service fees they carry. Autodesk, Revit and
+   AutoCAD are registered trademarks of Autodesk, Inc.; viCAD is not affiliated with or endorsed
+   by Autodesk, Inc. The Software includes open-source components that remain under their own
+   licenses.
+
+4. Your data. The Software works locally on your computer. It does not send your documents,
+   files or usage data to viway or to anyone else. What an AI agent you connect to the Software
+   does with your data is governed by that agent's provider.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NON-INFRINGEMENT. An AI agent acting through the Software can change
+   your documents: keep backups and review its work.
+
+6. Limitation of liability. IN NO EVENT SHALL VIWAY BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, INCLUDING LOSS OF DATA OR PROFITS, ARISING FROM OR IN CONNECTION WITH THE SOFTWARE
+   OR ITS USE.
+
+7. Termination. This license ends automatically if you breach it. You must then remove the
+   Software.
+
+--------------------------------------------------------------------------------------------
+
+viCAD — лицензия пользователя
+Copyright (c) 2026 viway. Все права защищены.
+
+viCAD (расширение Visual Studio Code «viway.vicad», надстройка viCAD для Autodesk Revit, модуль
+viCAD для Autodesk AutoCAD и распространяемые с ними файлы — «Программа») — проприетарная
+программа. Она предоставляется по лицензии, а не продаётся.
+
+1. Использование. Вы можете бесплатно устанавливать и использовать Программу для любых законных
+   целей, в том числе в коммерческой работе, на любом числе своих компьютеров.
+
+2. Ограничения. Нельзя:
+   а) распространять, продавать, сдавать в аренду, сублицензировать или публиковать копии
+      Программы целиком или по частям — кроме ссылки на официальные источники (Visual Studio
+      Marketplace, Open VSX, https://github.com/moiseenkovv-sketch/vicad/releases);
+   б) изменять Программу и создавать производные от неё;
+   в) декомпилировать, дизассемблировать или иначе восстанавливать исходный код Программы,
+      кроме случаев, прямо разрешённых применимым законом вопреки этому ограничению.
+
+3. Сторонние программы. Программа работает вместе с программами, которые вы получаете отдельно, —
+   Autodesk Revit, Autodesk AutoCAD, Claude Code и другими — по их собственным лицензиям. Их
+   соблюдение и их оплата — на вас. Autodesk, Revit и AutoCAD — зарегистрированные товарные знаки
+   Autodesk, Inc.; viCAD не связан с Autodesk, Inc. и не одобрен ею. В Программу входят компоненты
+   с открытым кодом, они остаются под своими лицензиями.
+
+4. Ваши данные. Программа работает на вашем компьютере. Она не отправляет ваши документы, файлы и
+   сведения об использовании ни viway, ни кому-либо ещё. Что делает с данными ИИ-агент, которого
+   вы подключаете к Программе, определяет его поставщик.
+
+5. Без гарантий. ПРОГРАММА ПРЕДОСТАВЛЯЕТСЯ «КАК ЕСТЬ», БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ, ЯВНЫХ ИЛИ
+   ПОДРАЗУМЕВАЕМЫХ, В ТОМ ЧИСЛЕ ГАРАНТИЙ ПРИГОДНОСТИ ДЛЯ ПРОДАЖИ, ДЛЯ ОПРЕДЕЛЁННОЙ ЦЕЛИ И
+   ОТСУТСТВИЯ НАРУШЕНИЙ. ИИ-агент, работающий через Программу, может менять ваши документы:
+   держите резервные копии и проверяйте его работу.
+
+6. Ограничение ответственности. VIWAY НИ ПРИ КАКИХ ОБСТОЯТЕЛЬСТВАХ НЕ ОТВЕЧАЕТ ЗА ПРЕТЕНЗИИ,
+   УБЫТКИ И ИНУЮ ОТВЕТСТВЕННОСТЬ, В ТОМ ЧИСЛЕ ЗА ПОТЕРЮ ДАННЫХ ИЛИ ПРИБЫЛИ, ВОЗНИКШИЕ ИЗ
+   ПРОГРАММЫ ИЛИ В СВЯЗИ С ЕЁ ИСПОЛЬЗОВАНИЕМ.
+
+7. Прекращение. Лицензия прекращается сама при её нарушении. Тогда Программу нужно удалить.

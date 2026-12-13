@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Уязвимость / Security vulnerability
+    url: https://github.com/moiseenkovv-sketch/vicad/security/advisories/new
+    about: Сообщите закрыто, не публичным issue. Report privately, not as a public issue.
