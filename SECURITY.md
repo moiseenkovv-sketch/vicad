@@ -14,9 +14,10 @@ within a week.
 - The MCP server inside Revit and AutoCAD listens on **127.0.0.1 only** and requires a per-bridge
   token on every request.
 - viCAD makes **no outbound network requests** (no telemetry, no update checks).
-- The agent's access to files outside the project and to running programs is **off by default**.
+- The agent's access to running programs and writing files is **off by default**. Reading files outside
+  the project is **on by default** and can be turned off in the panel settings.
 
-Details: [docs/privacy.md](docs/privacy.md).
+Details: [docs/privacy.en.md](docs/privacy.en.md).
 
 ---
 

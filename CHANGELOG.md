@@ -1,5 +1,129 @@
 # Changelog
 
+## 0.3.0 — новая панель, английский язык, панель внутри AutoCAD, другие агенты
+
+Обновите и расширение, и надстройки: расширение предложит это само. *English notes are below.*
+
+### Панель
+
+- **Открывается сразу, без Revit и AutoCAD.** Вместо ожидания — следующий шаг с одной кнопкой: поставить надстройку, открыть
+  папку, запустить программу с нужным файлом. Видно, что именно мешает связи.
+- **Панель внутри AutoCAD** — та же, что в редакторе и в Revit. Вкладка viCAD на ленте или команда `VICAD`.
+- **Все разделы переработаны в одном стиле**, светлом и тёмном, и помещаются в узкую полосу. «?» в шапке объясняет, зачем
+  раздел нужен.
+- **«Фокус»** показывает активность агента за последние 15 минут, застрявшие шаги и открытые документы обеих программ.
+- **«Планерка»:** архив по дням с поиском, состояние карточки выбирается из списка, набранный текст не теряется при отказе.
+- **«Действия»** говорят, что стало с документом («Создано 2, изменено 5»), а причину отказа — словами. Есть вкладки «Правки» и
+  «Не вышло» и поиск.
+- **«Мастерская»:** скрипт с параметрами запускается прямо из панели; видно, что он изменил и менял ли что-нибудь.
+- **«Диалоги»** ведут к действиям выбранного диалога.
+- **«Подключения»:** какие документы видит агент каждой папки и как закрепить документ из другой.
+- **«Настройки»** собраны в три вкладки. Закрытое организацией или переменной среды так и подписано.
+
+### Английский язык
+
+- Панель, уведомления, команды, лента Revit и AutoCAD, ответы надстроек и документы — на русском и английском. Язык берётся у
+  редактора или программы; выбрать свой можно в «Настройках».
+
+### Агенты
+
+- **Настройки подключения — не только для Claude Code.** Antigravity, Codex, Kilo Code и Copilot получают свой файл
+  в папке проекта. Кому писать, решает настройка `vicad.agentClients`; по умолчанию — агентам, найденным на машине.
+- **«Подключения → Агенты»** в панели редактора: кому настройки записаны, кому нет, почему и что сделать. Там же
+  выключатель каждого агента и «Скопировать настройки» — для любого другого агента с поддержкой MCP.
+- **Codex** читает настройки только в папке, которой доверяет. Доверие подтверждаете вы в самом Codex; панель
+  напомнит, если этого не сделано.
+- **Блок viCAD в `AGENTS.md`** — тот же, что в `CLAUDE.md`, для агентов, которые читают этот файл.
+- **«Настройки → Мосты → Кто подключён»** называет агентов по имени.
+
+### Начало работы и доступность
+
+- Страница «Начало работы» на пять шагов открывается после установки; шаги отмечаются сами.
+- Панелью можно пользоваться с клавиатуры и с программой чтения с экрана.
+
+### Безопасность
+
+- **Ключ агента не пишется в файл, который попадёт в git**, лежит по ссылке за пределами проекта либо содержит
+  второй адрес или команду. Причину viCAD называет.
+- **Снятая надстройка не оставляет ключ в папке проекта.** «Снять надстройки» убирает её записи из `.mcp.json` и
+  файлов агентов, и сами они не возвращаются, пока надстройку не поставят снова.
+- **Съёмный диск — не свой.** На флешку и сетевую папку ключ без вашего согласия не пишется.
+- **У страницы панели в редакторе — строгие правила исполнения кода**, как у панели в Revit.
+- **Зависимости обновлены:** в пакете нет библиотек с известными уязвимостями.
+
+### Надёжность
+
+- **Панель внутри Revit и AutoCAD сама поднимается** после сбоя встроенного браузера. Раньше она пропадала до перезапуска
+  программы.
+- **Надстройка Revit работает в собственном окружении.** Её библиотеки не спорят с библиотеками Revit и других
+  надстроек.
+- **Прежнее расширение (viRevit, `checkarch.vicad`) больше не мешает.** Новое предлагает удалить его и ждёт, а не
+  спорит с ним за `.mcp.json`.
+- **«Отключиться» во время подключения держится**, а подключение не зависает, если мост не отвечает.
+- **Сбой в обработчике события не доходит до Revit и AutoCAD** — он остаётся в журнале viCAD.
+- **Журнал моста Revit пишется на диск**, как у AutoCAD: `%LocalAppData%\viCAD\logs\revit-bridge.log`. По нему видно,
+  почему мост не обновил настройки подключения проекта. Ключей доступа в журналах нет, и больше 2 МБ они не занимают.
+- **Журнал расширения не повторяет один и тот же отказ**, пока окно ждёт программу.
+- **Свой профиль встроенного браузера** у каждой программы и её года; прежний переезжает сам.
+
+### Исправлено
+
+- **Обновление `CLAUDE.md` могло вырезать текст инженера** — всё между меткой `viCAD:begin` без пары и настоящим
+  блоком viCAD.
+- **`CLAUDE.md` с BOM и не в UTF-8.** BOM больше не теряется, а файл в другой кодировке viCAD не трогает.
+- **`createSofistikFromTemplate` затирал готовый расчёт.** Теперь для замены нужен явный `overwrite`.
+- **Доска заданий на миг пропадала** у того, кто читал её во время записи.
+- **Уведомления не закрывают шапку панели** и гаснут сами.
+- **При одном открытом Revit** «Подключиться» не спрашивает, какой из нескольких выбрать.
+
+### Для организаций
+
+- Политики в реестре Windows запрещают скрипты агента, запуск программ и чтение файлов. Страница для ИТ-отдела —
+  [docs/IT.md](https://github.com/moiseenkovv-sketch/vicad/blob/main/docs/IT.md).
+
+### Документы
+
+- **Исправлена неточность о доступе к диску.** README и страница о приватности говорили, что чтение файлов вне проекта
+  по умолчанию выключено. На деле оно включено с первой версии; выключены запуск программ и запись. Переключатели —
+  в настройках панели.
+
+### Изменения поведения
+
+- Панель открывается с «Фокуса».
+- AutoCAD при первом запуске после обновления сам покажет палитру viCAD. Закройте её, и AutoCAD это запомнит.
+- Скрипт, который ничего не изменил, в журнале назван «Модель не менялась» и правкой не считается.
+- В папке проекта могут появиться `.agents/mcp_config.json`, `.codex/config.toml`, `.kilo/kilo.json`,
+  `.vscode/mcp.json` и блок в `AGENTS.md`. Файлы с ключом viCAD добавляет в `.gitignore`. Не нужны — выключите агентов
+  в «Подключениях» или задайте `"vicad.agentClients": []`.
+- Работа с инструментами viCAD проверена в Claude Code и Antigravity, для Codex — чтение настроек проекта. Запись для
+  Kilo Code и Copilot сделана по их документации.
+
+### In English
+
+- **English interface.** The panel, notifications, commands, the Revit and AutoCAD ribbon, add-in messages and the documentation
+  are in English and Russian. viCAD follows the language of the editor or the program, or the one you choose in Settings.
+- **The panel opens without Revit or AutoCAD** and shows the next step with one button: install the add-in, open a folder, start
+  the program with the right file.
+- **A panel inside AutoCAD**, the same as in the editor and in Revit: the viCAD ribbon tab or the `VICAD` command.
+- **Every section has been redesigned** in one style, light and dark, and fits a narrow side bar. The “?” button explains what a
+  section is for.
+- **Actions** tell you what happened to the document (“2 created, 5 modified”) and explain refusals in words. **Workshop** runs
+  scripts with parameters and shows what they changed.
+- **A “Get started” page** with five steps opens after installation.
+- **Keyboard and screen reader support** throughout the panel.
+- **The panel inside Revit and AutoCAD recovers by itself** after its embedded browser fails. Before, it stayed closed until
+  you restarted the program.
+- **Policies for organizations** in the Windows registry block agent scripts, running programs and reading files:
+  [docs/IT.en.md](https://github.com/moiseenkovv-sketch/vicad/blob/main/docs/IT.en.md).
+- **More agents.** Antigravity, Codex, Kilo Code and GitHub Copilot get their own connection file in the project folder, in addition
+  to Claude Code. Choose which ones in Connections. Tool calls were checked in Claude Code and Antigravity; the files for Kilo Code
+  and Copilot follow their documentation.
+- **Security.** The agent key is never written to a file that git would track, and removing the add-ins removes it from the project.
+  The packaged libraries have no known vulnerabilities.
+- **Isolation.** The Revit add-in runs in its own load context, so its libraries do not clash with those of Revit or other add-ins.
+- **Correction.** Earlier documents said that reading files outside the project was off by default. It has been on since the first
+  version; running programs and writing files are off. You can change both in Settings.
+
 ## 0.2.1 — защита и надёжность
 
 Выпуск посвящён безопасности: закрыта большая часть находок независимого аудита 0.2.0, остальное — в
